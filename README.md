@@ -2,21 +2,22 @@
 
 静的HTML/CSSのみで構成されています。サーバー側プログラムやデータベースは不要です。
 
-## App Store Connectで使用するURL例
+## 公開構成
 
-GitHub Pagesを `https://<ユーザー名>.github.io/<リポジトリ名>/` で公開した場合:
+- デベロッパWebサイト: `https://yukis-developer.github.io/Mobile_Apps/`
+- BizClip詳細: `https://yukis-developer.github.io/Mobile_Apps/BizClip/`
+- BizClip Support URL: `https://yukis-developer.github.io/Mobile_Apps/BizClip/support.html`
+- BizClip Privacy Policy URL: `https://yukis-developer.github.io/Mobile_Apps/BizClip/privacy-policy.html`
+- BizClip利用規約: `https://yukis-developer.github.io/Mobile_Apps/BizClip/terms.html`
 
-- デベロッパWebサイト / Marketing URL: `https://<ユーザー名>.github.io/<リポジトリ名>/`
-- BizClip詳細ページ: `https://<ユーザー名>.github.io/<リポジトリ名>/bizclip.html`
-- Support URL: `https://<ユーザー名>.github.io/<リポジトリ名>/support.html`
-- Privacy Policy URL: `https://<ユーザー名>.github.io/<リポジトリ名>/privacy-policy.html`
-- 利用規約: `https://<ユーザー名>.github.io/<リポジトリ名>/terms.html`
+今後ほかのアプリを追加する場合は、`BizClip`と同じようにアプリ名ごとのフォルダを作成してください。デベロッパートップには共通サポートページを置かず、各アプリの詳細ページから各アプリ専用のサポートページへ移動します。
 
-## 公開手順（GitHub Pages）
+## 更新手順
 
-1. 公開用リポジトリのルートへ、このフォルダ内のファイルを配置します。
-2. GitHubのリポジトリで `Settings` → `Pages` を開きます。
-3. Branchを選択し、ルートフォルダから公開します。
-4. 発行されたHTTPS URLをシークレットウィンドウとスマートフォンで確認します。
+1. GitHub Pages用リポジトリの既存ファイルをバックアップします。
+2. 旧構成のルート直下にある `bizclip.html`、`support.html`、`privacy-policy.html`、`terms.html` を削除します。
+3. このZIPの内容をリポジトリのルートへ配置します。
+4. GitHubの `Settings` → `Pages` で公開Branchとルートフォルダを確認します。
+5. 上記5つのURLをシークレットウィンドウとスマートフォンで確認します。
 
 `assets/bizclip-icon.png` はBizClipのアプリアイコンです。
