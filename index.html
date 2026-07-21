@@ -3,71 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2f6fa" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#08111d" media="(prefers-color-scheme: dark)">
-  <title>Yuki Sakamoto | Developer &amp; Creator</title>
-  <meta name="description" content="Yuki Sakamotoが開発・公開しているアプリの公式デベロッパWebサイトです。">
-  <link rel="icon" href="assets/bizclip-icon.png">
-  <link rel="apple-touch-icon" href="assets/bizclip-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0b2545" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#080d18" media="(prefers-color-scheme: dark)">
+  <title>BizClip | Yuki Sakamoto</title>
+  <meta name="description" content="名刺管理とAI分析をシンプルに行えるiPhoneアプリ、BizClipの公式ページです。">
+  <link rel="icon" href="../assets/bizclip-icon.png">
+  <link rel="apple-touch-icon" href="../assets/bizclip-icon.png">
+  <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="bizclip-page">
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Yuki Sakamoto ホーム">
-      <span class="brand-mark">Y</span><span>Yuki Sakamoto</span>
-    </a>
+    <a class="brand" href="../index.html"><span class="brand-mark">Y</span><span>Yuki Sakamoto</span></a>
     <nav class="site-nav" aria-label="メインナビゲーション">
-      <a href="#apps">Apps</a>
-      <a href="mailto:yukis_developer1@gmail.com">Contact</a>
+      <a href="../index.html#apps">Apps</a><a href="support.html">Support</a><a href="mailto:bizclipapp@gmail.com">Contact</a>
     </nav>
   </div>
 </header>
 
-<main class="page-shell developer-home">
-  <section class="developer-intro" aria-labelledby="developer-name">
-    <h1 id="developer-name">Yuki Sakamoto</h1>
-    <p>DEVELOPER and CREATOR</p>
+<main class="page-shell">
+  <section class="bizclip-hero" aria-labelledby="bizclip-heading">
+    <div class="bizclip-hero-copy">
+      <p class="eyebrow">BizClip · Business Card Management</p>
+      <h1 id="bizclip-heading">名刺を整理し、<br><span class="gradient-text">次に会うべき相手を見つける。</span></h1>
+      <p class="hero-copy">撮影した名刺をフォルダごとに整理し、必要なときにすぐ検索。利用者が選択したAIサービスを使い、営業先や協業候補などを優先順位付きで整理できます。</p>
+      <div class="badges"><span class="badge">iPhone</span><span class="badge">名刺管理</span><span class="badge">AI分析</span><span class="badge">アカウント登録不要</span></div>
+      <div class="app-actions">
+        <a class="button button-primary" href="https://apps.apple.com/app/id6751458157" rel="noopener">App Storeで見る</a>
+        <a class="button button-secondary" href="support.html">サポート</a>
+      </div>
+    </div>
+    <div class="bizclip-motion" aria-hidden="true">
+      <div class="motion-card motion-card-back"><span>CAPTURE</span><i></i><b>Business Card</b></div>
+      <div class="motion-card motion-card-middle"><span>ORGANIZE</span><i></i><b>Project Folder</b></div>
+      <div class="motion-card motion-card-front"><span>ANALYZE</span><i></i><b>Next Action</b></div>
+      <div class="motion-orbit"></div>
+    </div>
   </section>
 
-  <section class="apps-showcase" id="apps" aria-labelledby="apps-title">
-    <div class="showcase-heading">
-      <h2 id="apps-title">APPS</h2>
-    </div>
+  <section class="catchphrase-strip" aria-label="BizClipの特徴">
+    <p><strong>撮る。整う。すぐ見つかる。</strong><span>名刺管理を、もっと軽やかに。</span></p>
+    <p><strong>しまうだけで終わらせない。</strong><span>名刺の情報を、次の判断へ。</span></p>
+    <p><strong>つながりを、次のアクションへ。</strong><span>候補と優先順位を見える形に。</span></p>
+  </section>
 
-    <article class="app-showcase-card">
-      <div class="app-showcase-visual">
-        <img src="assets/bizclip-icon.png" alt="BizClip アプリアイコン">
-      </div>
-      <div class="app-showcase-body">
-        <div class="app-title-row">
-          <div>
-            <p class="app-category">Business Card Management · iPhone</p>
-            <h3>BizClip</h3>
-          </div>
-          <span class="status-badge">Available</span>
-        </div>
-        <p class="app-summary">名刺の登録・整理・検索と、営業先や協業候補を整理するAI分析を、ひとつのアプリで行えます。</p>
-        <ul class="app-checks" aria-label="BizClipでできること">
-          <li>名刺を撮影・登録してフォルダごとに整理</li>
-          <li>氏名、会社、部署、メモなどから検索</li>
-          <li>AI分析で候補や優先順位を整理</li>
-          <li>面倒なアカウント登録は不要</li>
-        </ul>
-        <div class="app-actions compact-actions">
-          <a class="button button-primary" href="BizClip/index.html">アプリの詳細</a>
-          <a class="button button-secondary" href="https://apps.apple.com/app/id6751458157" rel="noopener">App Store</a>
-        </div>
-      </div>
-    </article>
+  <section class="feature-grid bizclip-feature-grid" aria-label="主な機能">
+    <article class="feature"><h3>名刺をすばやく登録</h3><p>カメラ撮影と文字読み取りを使い、名刺情報の入力を支援します。</p></article>
+    <article class="feature"><h3>フォルダで整理</h3><p>案件、業界、イベントなど、自分の使い方に合わせて名刺を分類できます。</p></article>
+    <article class="feature"><h3>検索と確認</h3><p>氏名、会社、部署、メモなどから、必要な名刺へすぐにアクセスできます。</p></article>
+    <article class="feature"><h3>AI分析</h3><p>分析対象と依頼内容を指定し、候補の優先順位や次のアクションを整理できます。</p></article>
+  </section>
+
+  <section class="section content-card">
+    <h2>関連ページ</h2>
+    <p><a href="support.html">サポート・お問い合わせ</a><br><a href="privacy-policy.html">プライバシーポリシー</a><br><a href="terms.html">利用規約</a></p>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <span>© 2026 Yuki Sakamoto</span>
-    <div class="footer-links"><a href="#apps">Apps</a><a href="mailto:yukis_developer1@gmail.com">Contact</a></div>
-  </div>
-</footer>
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 Yuki Sakamoto</span><div class="footer-links"><a href="../index.html">Developer Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a></div></div></footer>
 </body>
 </html>
